@@ -47,13 +47,14 @@ Home Page: Login and Registration
 Dashboard: Url uploading  
 ## Output Pages: 
 The login page looks like this 
- <img width="1080" alt="registration" src="https://user-images.githubusercontent.com/22124420/66366563-7cb1d800-e956-11e9-8261-84c04286a0ce.PNG">
+<img width="1080" alt="login" src="https://user-images.githubusercontent.com/22124420/66366565-7d4a6e80-e956-11e9-899b-8d605e1a80f8.png">
 
 Here comes the registration page: 
-<img width="1080" alt="dashboard" src="https://user-images.githubusercontent.com/22124420/66366564-7d4a6e80-e956-11e9-92ef-240011a301bf.PNG">
+<img width="1080" alt="registration" src="https://user-images.githubusercontent.com/22124420/66366563-7cb1d800-e956-11e9-8261-84c04286a0ce.PNG">
  
 And then the vido upload page: 
-<img width="1080" alt="login" src="https://user-images.githubusercontent.com/22124420/66366565-7d4a6e80-e956-11e9-899b-8d605e1a80f8.png">
+<img width="1080" alt="dashboard" src="https://user-images.githubusercontent.com/22124420/66366564-7d4a6e80-e956-11e9-92ef-240011a301bf.PNG">
+
  
 ### Implementation: 
 The code is submitted to GitHub:  https://github.com/GVSRohita/ASEProject
