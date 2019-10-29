@@ -47,19 +47,30 @@ Home Page: List of recommeneded videos show up and the video plays in the frame 
 
 ## Output Pages:
 The login page looks like this
-picture
+
+<img width="1080" alt="login" src="https://user-images.githubusercontent.com/22124420/67738511-fe88a480-f9dc-11e9-8da4-57ec9cf894a7.PNG">
 
 Here comes the registration page:
-picture
+
+<img width="1080" alt="register" src="https://user-images.githubusercontent.com/22124420/67738512-fe88a480-f9dc-11e9-9daa-d522211fc084.PNG">
 
 Home:
-picture
 
-Home component
-picture
+<img width="1080" alt="home" src="https://user-images.githubusercontent.com/22124420/67738514-ff213b00-f9dc-11e9-8b88-45dbfcefa406.PNG">
 
-Index.js
-picture
+Home component:
+
+<img width="1080" alt="home ts" src="https://user-images.githubusercontent.com/22124420/67738513-fe88a480-f9dc-11e9-8378-dcbfd7acf530.PNG">
+
+Index.js:
+
+<img width="1080" alt="index js" src="https://user-images.githubusercontent.com/22124420/67738510-fe88a480-f9dc-11e9-81f7-1520c30a0456.PNG">
+
+<img width="1080" alt="index js 2" src="https://user-images.githubusercontent.com/22124420/67738515-ff213b00-f9dc-11e9-8889-87bb9e3a52fb.PNG">
+
+<img width="1080" alt="index js 3" src="https://user-images.githubusercontent.com/22124420/67738516-ff213b00-f9dc-11e9-891f-0533cb7bb08a.PNG">
+
+<img width="1080" alt="index js 4" src="https://user-images.githubusercontent.com/22124420/67738517-ff213b00-f9dc-11e9-9b50-af7d7bb437d7.PNG">
 
 ## Implementation:
 The code is submitted to GitHub: https://github.com/GVSRohita/ASEProject The video of this increment can be found here: https://youtu.be/_BjgRZ05gLQ
